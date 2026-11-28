@@ -302,9 +302,11 @@ export const CERTIFICATIONS = [
 
 export const SUMMARY = "Final-year Computer Science undergraduate at SRMIST working across AI/ML, applied AI, and full-stack software. I build models, data-backed products, and dependable applications with careful evaluation, clear interfaces, and reliable APIs.";
 
+const resumeFileName = "Srijan_Singh_Resume.pdf";
+
 export const PROFILE = {
   name: "Srijan Singh",
-  role: "AI/ML & Full-Stack Engineer",
+  role: "Software Engineering",
   subRole: "Applied AI · Machine learning · Product engineering",
   college: "SRM Institute of Science and Technology",
   cgpa: "9.14/10",
@@ -317,7 +319,9 @@ export const PROFILE = {
   github: "https://github.com/SrijanSingh2006",
   linkedin: "https://www.linkedin.com/in/srijan-singh-999a552a9",
   leetcode: "https://leetcode.com/u/Srijan1234/",
-  resumePdfUrl: `${import.meta.env.BASE_URL}Srijan_Singh_Resume_Deccan.pdf`,
+  resumeFileName,
+  resumePdfUrl: `${import.meta.env.BASE_URL}${resumeFileName}`,
+  resumePreviewUrl: `${import.meta.env.BASE_URL}resume-preview.webp`,
 };
 
 export const STATS = [

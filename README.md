@@ -1,8 +1,8 @@
-# Srijan Singh · AI/ML & Full-Stack Portfolio
+# Srijan Singh · Software Engineering Portfolio
 
 **Live portfolio** · <https://srijansingh2006.github.io/PERSONAL-PORFOLIO-WEBSITE/>
 
-I’m a computer science student at SRMIST building applied machine learning projects, AI workflows, and full-stack software.
+I’m a computer science student at SRMIST building web and mobile apps, backend services, and tools for working with data.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./docs/portfolio-preview.webp">

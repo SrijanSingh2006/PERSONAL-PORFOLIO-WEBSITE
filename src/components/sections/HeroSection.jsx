@@ -4,7 +4,7 @@ import { Github, LeetCode, Linkedin } from "../Icons";
 import { PROFILE } from "../../data/portfolioData";
 import { PROJECTS } from "../../data/projects";
 
-const specialties = ["AI / ML", "FULL-STACK", "DATA", "APPLIED AI"];
+const specialties = ["WEB & MOBILE", "BACKEND", "DATA", "APPLIED ML"];
 
 export default function HeroSection() {
   const [playing, setPlaying] = useState(() => !window.matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -26,17 +26,17 @@ export default function HeroSection() {
       <div className="hero-new-layout">
         <div className="hero-new-copy">
           <div className="hero-new-kicker">
-            <span className="hero-kicker-role"><span className="hero-new-dot" aria-hidden="true" /> AI / ML & SOFTWARE ENGINEER</span>
+            <span className="hero-kicker-role"><span className="hero-new-dot" aria-hidden="true" /> Software engineering</span>
             <span className="hero-kicker-line" aria-hidden="true" />
             <span>{PROFILE.location}</span>
           </div>
           <p className="hero-new-intro">Hey, I’m <strong>{PROFILE.name}</strong> <Asterisk aria-hidden="true" size={23} /></p>
           <h1>
-            <span className="hero-title-line">Building the</span>{" "}
-            <span className="hero-title-line"><span className="hero-gradient-word hero-loop">intelligent</span></span>{" "}
-            <span className="hero-title-line">side of things.</span>
+            <span className="hero-title-line">Software for</span>{" "}
+            <span className="hero-title-line"><span className="hero-gradient-word hero-loop">everyday</span></span>{" "}
+            <span className="hero-title-line">problems.</span>
           </h1>
-          <p className="hero-new-description">From machine learning models to full-stack products, I turn ambitious ideas into experiences people can actually use.</p>
+          <p className="hero-new-description">I’m a computer science student at SRMIST. I build web and mobile apps, backend services, and tools for working with data.</p>
           <div className="hero-new-actions">
             <a className="hero-new-primary" href="#projects">Explore my work <ArrowDownRight size={19} /></a>
             <a className="hero-new-secondary" href={PROFILE.resumePdfUrl} target="_blank" rel="noreferrer"><FileText size={17} /> View résumé <ArrowUpRight size={16} /></a>

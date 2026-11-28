@@ -10,13 +10,13 @@ export default function FigmaAboutSection() {
       <div className="section-shell about-layout">
         <motion.div initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-70px" }} className="about-story">
           <p className="eyebrow"><span>01</span> A LITTLE ABOUT HOW I WORK</p>
-          <h2>The useful part of AI is what happens <em>after</em> the prompt.</h2>
-          <p className="about-lede">I’m a final-year CSE undergrad at SRMIST, drawn to the engineering that keeps AI applications dependable: schemas, evaluation, review states, and good interfaces.</p>
+          <h2>I build software and test it against <em>real workflows.</em></h2>
+          <p className="about-lede">My internships have covered full-stack development, data quality, and software and AI evaluation. I bring that experience to projects ranging from trip planning apps to tools for reviewing engineering data.</p>
           <p className="about-detail">I like taking fuzzy requirements and making them concrete. In practice, that means building a small tool, checking its edge cases, documenting how it works, and listening when a user says something feels off.</p>
 
           <div className="about-facts">
-            <div><span>01</span><strong>Think in systems</strong><p>Prompts, data contracts, and failure paths belong in the same conversation.</p></div>
-            <div><span>02</span><strong>Make it legible</strong><p>Clear tools and careful documentation help teams work with AI confidently.</p></div>
+            <div><span>01</span><strong>Test the edge cases</strong><p>I check what happens when an input is missing, a service is offline, or a result needs review.</p></div>
+            <div><span>02</span><strong>Document how it works</strong><p>I write setup notes and include example data so others can try the workflow themselves.</p></div>
           </div>
 
           <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="text-link about-link">A little more on LinkedIn <ArrowUpRight size={15} /></a>
