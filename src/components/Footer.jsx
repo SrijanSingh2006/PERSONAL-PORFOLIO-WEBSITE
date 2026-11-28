@@ -26,7 +26,7 @@ export default function Footer() {
               <span className="font-display font-extrabold text-xl tracking-tight gradient-text">Srijan Singh.</span>
             </div>
             <p className="text-sm text-textMuted leading-relaxed max-w-xs">
-              AI workflow and full-stack engineer building governed LLM systems, evaluation pipelines, and tools for people.
+              Computer science student building web and mobile apps, backend services, and data tools.
             </p>
           </div>
 

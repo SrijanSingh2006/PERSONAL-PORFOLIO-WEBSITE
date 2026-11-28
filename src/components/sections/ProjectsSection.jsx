@@ -30,11 +30,11 @@ export default function ProjectsSection({ onOpenModal }) {
       <div className="section-shell">
         <motion.div initial={reducedMotion ? false : { opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-70px" }} className="projects-heading">
           <div>
-            <p className="eyebrow"><span>02</span> SELECTED WORK · AI / ML · SOFTWARE</p>
-            <h2>From intelligent models<br /><span>to useful products.</span></h2>
+            <p className="eyebrow"><span>02</span> SELECTED WORK</p>
+            <h2>Software, data, and<br /><span>applied machine learning.</span></h2>
           </div>
           <div className="projects-heading-aside">
-            <p>Applied machine learning, AI products, and full-stack systems—explore the work by discipline or open a case study for the details.</p>
+            <p>Browse web and mobile apps, backend systems, and data projects. Each case study links to the source code.</p>
             <a href="https://github.com/SrijanSingh2006" target="_blank" rel="noreferrer" className="text-link"><Github size={16} /> Browse GitHub <ArrowRight size={15} /></a>
           </div>
         </motion.div>
