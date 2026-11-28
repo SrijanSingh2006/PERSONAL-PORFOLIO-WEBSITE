@@ -302,7 +302,7 @@ export const CERTIFICATIONS = [
 
 export const SUMMARY = "Final-year Computer Science undergraduate at SRMIST working across AI/ML, applied AI, and full-stack software. I build models, data-backed products, and dependable applications with careful evaluation, clear interfaces, and reliable APIs.";
 
-const resumeFileName = "Srijan_Singh_Resume.pdf";
+const resumePdfPath = "Srijan_Singh_Resume.pdf?v=bitcs-sd";
 
 export const PROFILE = {
   name: "Srijan Singh",
@@ -319,9 +319,12 @@ export const PROFILE = {
   github: "https://github.com/SrijanSingh2006",
   linkedin: "https://www.linkedin.com/in/srijan-singh-999a552a9",
   leetcode: "https://leetcode.com/u/Srijan1234/",
-  resumeFileName,
-  resumePdfUrl: `${import.meta.env.BASE_URL}${resumeFileName}`,
-  resumePreviewUrl: `${import.meta.env.BASE_URL}resume-preview.webp`,
+  resumeLabel: "BITCS SD",
+  resumeFileName: "Srijan_Singh_Resume_BITCS_SD.pdf",
+  resumePdfUrl: `${import.meta.env.BASE_URL}${resumePdfPath}`,
+  resumePreviewUrls: ["resume-preview.webp?v=bitcs-sd", "resume-preview-page-2.webp"].map(
+    (page) => `${import.meta.env.BASE_URL}${page}`,
+  ),
 };
 
 export const STATS = [
